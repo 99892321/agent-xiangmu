@@ -1,5 +1,13 @@
 # 更新日志
 
+## v10.0-hq-only · 2026-11-27
+
+### 变更
+- 只保留第 10 款主题「HQ 智能总部」，完全删除其余 9 款主题（OPS、SPIDER、NEURAL、FACTORY、NEBULA、FORGE、WORKS、ION、PARK）的模板与挂载函数
+- 删除主题切换面板、主题轮换（T 键）与 three.js 按需加载；页面打开即直接显示 HQ
+- `index.html` 从 21,156 行 / 1.5 MB 精简到约 3,320 行 / 264 KB
+- README 改为 HQ 单主题说明；LICENSE 与版权声明保持不变
+
 ## v10.0 · 2026-10-28
 
 ### 新增
